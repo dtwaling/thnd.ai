@@ -1,8 +1,11 @@
+# ide-specific directories
+.idea/
+.vscode/
+
 # build output
 dist/
 # generated types
 .astro/
-.vscode/
 .wrangler/
 
 # dependencies

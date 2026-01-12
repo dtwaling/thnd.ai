@@ -18,6 +18,7 @@ export default defineConfig({
       components: {
         ThemeProvider: './src/components/theme/ForceDarkTheme.astro',
         ThemeSelect: './src/components/theme/EmptyComponent.astro',
+        Hero: './src/components/Hero.astro',
       },
       title: 'THND.ai',
       logo: {
